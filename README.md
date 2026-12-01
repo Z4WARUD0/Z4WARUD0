@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[Rentry](https://rentry.co/partytim3) 󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠☆ [atabook](https://greatestplan.atabook.org/)  ☆ [Pronouns](https://en.pronouns.page/@Kutaro) 
+[Rentry](https://rentry.co/partytim3) 󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠☆ [atabook](https://greatestplan.atabook.org/)  ☆ [Pronouns](https://en.pronouns.page/@Kutaro) ☆ [straw](https://the-batman-lego-movie.straw.page)  
 
 </div>
 <img width="99" height="56" alt="tumblr_036c3f9cbd0837c9da92fd995b0b81a3_5fd0c4b9_100" src="https://github.com/user-attachments/assets/437fe5d7-5a3a-436f-8731-4a80f692153c" />
@@ -17,7 +17,7 @@
 <img width="99" height="56" alt="tumblr_6862599c4d7ea79e223e2e844d5722d1_fae3a448_100" src="https://github.com/user-attachments/assets/2f65310c-6cd1-47d6-8170-d9e4207c6582" />
 <img width="99" height="55" alt="tumblr_ec7f20be49a2934f0a1234ef8a98c27c_4546ee4a_100" src="https://github.com/user-attachments/assets/565a289b-027b-411c-ab98-e2d97565a382" />
 
- ${\color{purple}\text{hi! :D Am Sakura or spawn or anything else i dont mind. Also love to be called Elizabeth.}}$ 
+ ${\color{purple}\text{hi! :D Am}}$   ${\color{dcbf67}\text{Sakura}}$ ${\color{purple}\text{ or spawn or anything else i dont mind. Also love to be called Elizabeth.}}$ 
 
 ${\color{purple}\text{ask for ask for social if u want anythin'}}$ 
 
@@ -25,7 +25,9 @@ ${\color{purple}\text{i dont mind any Pronouns but am she/her}}$
 
 ${\color{purple}\text{English is NOT by mother/first language, ok? i suck.}}$ 
 
-${\color{purple}\text{More about me in Rentry}}$
+${\color{dcbf67}\text{More about me in Rentry}}$
+
+<img width="300" alt="ASBR_Josuke(DIU)_Talking_CutIn" src="https://github.com/user-attachments/assets/f055da65-a7ae-4b35-a1ca-8d58d3d16f5c" />
 
 <p align="right">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=313acd3to2gk3hhsf7ixksccj7cm&redirect=true">
