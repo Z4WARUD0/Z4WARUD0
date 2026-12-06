@@ -21,7 +21,7 @@
 
 ${\color{purple}\text{ask for ask for social if u want anythin'}}$ 
 
-${\color{purple}\text{i dont mind any Pronouns but am she/her}}$ 
+${\color{purple}\text{i dont mind any Pronouns but prefer she/her}}$ 
 
 ${\color{purple}\text{English is NOT by mother/first language, ok? i suck.}}$ 
 
