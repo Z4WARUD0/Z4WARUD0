@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[Rentry](https://rentry.co/partytim3) 󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠☆ [atabook](https://greatestplan.atabook.org/)  ☆ [Pronouns](https://en.pronouns.page/@Kutaro) ☆ [straw](https://the-batman-lego-movie.straw.page)  
+[Rentry](https://rentry.co/THEbigbad) 󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠☆ [atabook](https://greatestplan.atabook.org/)  ☆ [Pronouns](https://en.pronouns.page/@Kutaro) ☆ [straw](https://the-batman-lego-movie.straw.page)  
 
 </div>
 <img width="99" height="56" alt="tumblr_036c3f9cbd0837c9da92fd995b0b81a3_5fd0c4b9_100" src="https://github.com/user-attachments/assets/437fe5d7-5a3a-436f-8731-4a80f692153c" />
