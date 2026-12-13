@@ -31,7 +31,7 @@ ${\color{dcbf67}\text{More about me in Rentry}}$
 
 <p align="right">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=313acd3to2gk3hhsf7ixksccj7cm&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=313acd3to2gk3hhsf7ixksccj7cm&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true" alt="Spotify Profile" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=313acd3to2gk3hhsf7ixksccj7cm&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true" alt="Spotify Profile" />
   </a>
 </p>
 
